@@ -1,0 +1,5 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-p001/nirs/sub-p001_task-sandplay_nirs.snirf	p001	40	46b65033f757	n/a	0.109226	0.0	0.0	0.0	-1.48365	n/a	n/a	n/a
+sub-p002/nirs/sub-p002_task-sandplay_nirs.snirf	p002	40	46b65033f757	n/a	0.130752	0.0	0.0	0.0	-1.62869	n/a	n/a	n/a
+sub-p003/nirs/sub-p003_task-sandplay_nirs.snirf	p003	40	46b65033f757	n/a	0.22017	0.0	0.0	0.0	-0.375692	n/a	n/a	n/a
+sub-p004/nirs/sub-p004_task-sandplay_nirs.snirf	p004	40	46b65033f757	n/a	0.101227	0.0	0.0	0.0	-1.69486	n/a	n/a	n/a

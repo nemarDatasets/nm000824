@@ -1,0 +1,9 @@
+Paper: Inter-Brain Synchronization During Sandplay Therapy: Individual Analyses
+DOI: https://doi.org/10.3389/fpsyg.2021.723211
+Journal / year: Frontiers in Psychology 2021
+File: 10.3389_fpsyg.2021.723211.pdf (sha256 9fb67f00e34e8898756f735e36df07814ee06a9dbd83e0285dd2c26923acdc9a, 1816116 bytes)
+Downloaded from: https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf (final URL https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.723211/pdf)
+Version: publishedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W3216886941 location https://doi.org/10.3389/fpsyg.2021.723211 field "license" = 'cc-by'; retrieved 2026-11-05T11:19:00Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

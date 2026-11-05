@@ -1,0 +1,222 @@
+{
+  "id": "dryad_10_5061_dryad_2z34tmpmt",
+  "cid": "dryad:10.5061/dryad.2z34tmpmt",
+  "format": "table",
+  "formats_seen": {
+    "table": 4,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 4,
+  "recordings": [
+    {
+      "bids": "sub-p001/nirs/sub-p001_task-sandplay_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6206,
+      "n_times_out": 6206,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.692307692307962,
+      "fs_out": 7.692307692307962,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 7,
+      "events_out": 7,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "source/detector pairs from the export header pair list (40 pairs)",
+        "Shimadzu text export (Hb values as exported; unit not stated in the file); Mark column codes -> events",
+        "probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from source metadata: metadata text"
+      ],
+      "events_stats": {
+        "raw_rows": 7,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 7,
+      "events_tsv": 7,
+      "events_max_onset_s": 804.83,
+      "events_min_onset_s": 8.45,
+      "events_onset_unparsable": 0,
+      "fs": 7.69231,
+      "duration_s": 806.78,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWHBO": 40
+      }
+    },
+    {
+      "bids": "sub-p002/nirs/sub-p002_task-sandplay_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6994,
+      "n_times_out": 6994,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.692307692307962,
+      "fs_out": 7.692307692307962,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 4,
+      "events_out": 4,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "source/detector pairs from the export header pair list (40 pairs)",
+        "Shimadzu text export (Hb values as exported; unit not stated in the file); Mark column codes -> events",
+        "probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from source metadata: metadata text"
+      ],
+      "events_stats": {
+        "raw_rows": 4,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 4,
+      "events_tsv": 4,
+      "events_max_onset_s": 899.86,
+      "events_min_onset_s": 30.68,
+      "events_onset_unparsable": 0,
+      "fs": 7.69231,
+      "duration_s": 909.22,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWHBO": 40
+      }
+    },
+    {
+      "bids": "sub-p003/nirs/sub-p003_task-sandplay_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 8645,
+      "n_times_out": 8645,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.692307692307962,
+      "fs_out": 7.692307692307962,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 5,
+      "events_out": 5,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "source/detector pairs from the export header pair list (40 pairs)",
+        "Shimadzu text export (Hb values as exported; unit not stated in the file); Mark column codes -> events",
+        "probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from source metadata: metadata text"
+      ],
+      "events_stats": {
+        "raw_rows": 5,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 5,
+      "events_tsv": 5,
+      "events_max_onset_s": 972.01,
+      "events_min_onset_s": 19.37,
+      "events_onset_unparsable": 0,
+      "fs": 7.69231,
+      "duration_s": 1123.85,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWHBO": 40
+      }
+    },
+    {
+      "bids": "sub-p004/nirs/sub-p004_task-sandplay_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 6319,
+      "n_times_out": 6319,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.692307692307962,
+      "fs_out": 7.692307692307962,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 4,
+      "events_out": 4,
+      "ok": true,
+      "mne_ok": false,
+      "mne_error": "ValueError: At least two chromophore must exist in info, got [np.str_('hbo')]",
+      "notes": [
+        "source/detector pairs from the export header pair list (40 pairs)",
+        "Shimadzu text export (Hb values as exported; unit not stated in the file); Mark column codes -> events",
+        "probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from source metadata: metadata text"
+      ],
+      "events_stats": {
+        "raw_rows": 4,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 4,
+      "events_tsv": 4,
+      "events_max_onset_s": 647.92,
+      "events_min_onset_s": 12.61,
+      "events_onset_unparsable": 0,
+      "fs": 7.69231,
+      "duration_s": 821.47,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWHBO": 40
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "auto:folder": 4
+  },
+  "subjects": 4,
+  "subjects_census": "5",
+  "subjects_expected": 4,
+  "hours": 1.017,
+  "n_ok": 4,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 2.2
+}
