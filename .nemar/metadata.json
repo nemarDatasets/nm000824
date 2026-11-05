@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Akimoto, Michiko": {
+      "orcid": "0000-0002-6004-4131",
+      "affiliations": [
+        {
+          "name": "Toyo Eiwa University"
+        }
+      ]
+    },
+    "Tanaka, Takuma": {},
+    "Ito, Junko": {},
+    "Kubota, Yasutaka": {},
+    "Seiyama, Akitoshi": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.2z34tmpmt",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2021.723211",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000824",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000824",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "NIRS data during sandplay and interview",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "9.32 MB (5 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired simultaneously from client-therapist pairs during sandplay therapy and a subsequent interview. The data support study of inter-brain synchronization and the neural basis of non-verbal psychotherapy. This is a BIDS-NIRS (SNIRF) conversion of four pair recordings, with oxygenated hemoglobin signals recorded on a Shimadzu system.",
+  "methods_description": "Two identical 20-channel probe sets were recorded simultaneously with a Shimadzu LABNIRS system at 780, 805 and 830 nm, one for each member of a client-therapist pair. Only oxyHb values were exported. Shimadzu text exports were converted to SNIRF 1.1 with Mark codes mapped to events, and no filtering or resampling was applied.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "sandplay therapy"
+    },
+    {
+      "term": "Psychotherapy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
+    },
+    {
+      "term": "inter-brain synchronization"
+    },
+    {
+      "term": "therapist-client interaction"
+    }
+  ],
+  "source_hash": "4ee6ebb2ba8c1e8c29fc2048c33ac1efe419f5647a93a423560465825785f856"
+}
