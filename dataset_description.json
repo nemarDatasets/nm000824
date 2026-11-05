@@ -1,5 +1,5 @@
 {
-  "Name": "NIRS data during sandplay and interview",
+  "Name": "fNIRS hyperscanning during sandplay therapy and interview (Akimoto et al. 2021)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",

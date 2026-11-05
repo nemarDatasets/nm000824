@@ -1,3 +1,8 @@
+1.0.2
+  - sourcedata/dryad_10.5061_dryad.2z34tmpmt/ unchanged (0 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS hyperscanning during sandplay therapy and interview (Akimoto et al. 2021)" (was "NIRS data during sandplay and interview").
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (0 files, 0 bytes; 5 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
