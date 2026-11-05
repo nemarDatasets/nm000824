@@ -1,0 +1,12 @@
+{
+  "id": "dryad_10_5061_dryad_2z34tmpmt",
+  "cid": "dryad:10.5061/dryad.2z34tmpmt",
+  "format": "table",
+  "n_selected": 4,
+  "n_ok": 4,
+  "n_fail": 0,
+  "subjects": 4,
+  "hours": 1.017,
+  "rt_all": true,
+  "converter_commit": "ca02b73ce3"
+}

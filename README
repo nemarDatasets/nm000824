@@ -1,0 +1,66 @@
+# NIRS data during sandplay and interview
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Interactions between the client (Cl) and therapist (Th) evolve therapeutic relationships in psychotherapy. An interpersonal link or therapeutic space is implicitly developed wherein certain important elements are expressed and shared. However, neural basis of psychotherapy, especially of non-verbal [...]
+
+## Source
+
+- Repository: dryad (dryad:10.5061/dryad.2z34tmpmt)
+- Dataset DOI: https://doi.org/10.5061/dryad.2z34tmpmt
+- URL: https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpmt
+- Creators (repository metadata): Akimoto, Michiko; Tanaka, Takuma; Ito, Junko; Kubota, Yasutaka; Seiyama, Akitoshi
+- Publication year: 2021
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
+- Associated paper: doi:10.3389/fpsyg.2021.723211 (Inter-Brain Synchronization During Sandplay Therapy: Individual Analyses) [paper link (confirmed, repo;reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 4 of 4 selected (table files in the release); subjects: 4; total duration: 1.017 h.
+- fNIRS recording files found by the census, by format: {'table': 4}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): sandplay.
+- Device (census): Shimadzu.
+- Wavelengths (census, nm): 780; 805; 830.
+- Signal type (census): Hb concentration (table names/headers).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 160}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 4 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- Each BIDS subject is one client-therapist pair recorded simultaneously with one Shimadzu system (source file Data_<n>.csv).
+- Channels 1-20 and 21-40 belong to two identical 20-channel probe sets (emitters/detectors 1-8 and 9-16, from the file's channel definition line); which set is the client and which the therapist is not stated in the release.
+
+## Conversion
+
+- Shimadzu LABNIRS/FOIRE text exports were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. Source/detector indices are the probe pairs listed in the export header; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- Shimadzu text exports; only files whose header ends in a Time(sec)/oxyHb table are signals.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 0 of 4 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: Shimadzu text export (Hb values as exported; unit not stated in the file); Mark column codes -> events; probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from source metadata: metadata text; source/detector pairs from the export header pair list (40 pairs).
+
+## Known issues
+
+- 4 of 4 converted files do not open with mne.io.read_raw_snirf (MNE-Python): MNE error: ValueError: At least two chromophore must exist in info, got [np.str_('hbo')] (the BIDS validator accepts them).
+- The release holds only oxyHb (no deoxyHb, totalHb or raw intensity), so no SNIRF layout opens in MNE-Python: MNE requires both HbO and HbR channels for haemoglobin data ('At least two chromophore must exist'). The HbO values are stored as released and open with any SNIRF/HDF5 reader.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 20 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Events are the Shimadzu Mark codes (code 1). The file's labelled Event column (Rest, Task, Interview start/end) is not converted in this version.
+
+## Known gaps
+
+- The release's Data_5.csv is a byte-identical copy of Data_4.csv; it was not converted, so the fifth pair described in the paper is not in the release..
+- Only oxyHb was exported by the authors (no deoxyHb/totalHb)..
+- Client and therapist channels are stored in one recording per pair (not split into separate BIDS subjects)..
+

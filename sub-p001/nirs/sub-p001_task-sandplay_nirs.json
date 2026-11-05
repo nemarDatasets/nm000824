@@ -1,0 +1,10 @@
+{
+  "TaskName": "sandplay",
+  "SamplingFrequency": 7.69231,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 806.78,
+  "RecordingType": "continuous",
+  "Manufacturer": "Shimadzu"
+}

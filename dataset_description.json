@@ -1,0 +1,33 @@
+{
+  "Name": "NIRS data during sandplay and interview",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Akimoto, Michiko",
+    "Tanaka, Takuma",
+    "Ito, Junko",
+    "Kubota, Yasutaka",
+    "Seiyama, Akitoshi"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5061/dryad.2z34tmpmt",
+    "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpmt",
+    "https://doi.org/10.3389/fpsyg.2021.723211"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ca02b73ce3",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5061/dryad.2z34tmpmt",
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpmt"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyg.2021.723211)."
+}
