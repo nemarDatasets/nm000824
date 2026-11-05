@@ -64,7 +64,7 @@ Interactions between the client (Cl) and therapist (Th) evolve therapeutic relat
 - Only oxyHb was exported by the authors (no deoxyHb/totalHb)..
 - Client and therapist channels are stored in one recording per pair (not split into separate BIDS subjects)..
 
-## Source data, code and quality checks (version 1.0.2)
+## Source data, code and quality checks (version 1.0.3)
 
 - sourcedata/dryad_10.5061_dryad.2z34tmpmt/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.

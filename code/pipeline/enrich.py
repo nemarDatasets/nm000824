@@ -527,7 +527,18 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     tokens = read_tokens(W)              # originals: tokens of the deposited conversion (sourcedata keeps release names)
     ft = files_tree or tree              # BIDS files of the current main (another lane's corrected tree when given)
     cd = conv_dir or f'{W}/conv'
-    ctokens = sorted(set(tokens) | set(read_tokens(os.path.dirname(cd)) if conv_dir else set()))   # our own texts
+    ctokens = set(tokens) | (set(read_tokens(os.path.dirname(cd))) if conv_dir else set())   # our own texts
+    # source participant codes that the conversion replaced by another label (subject_map.tsv) never appear outside
+    # sourcedata/ (Bruno rule 4, 5 Nov: the mapping only in sourcedata context)
+    for smp in {f'{cd}/subject_map.tsv', f'{W}/conv/subject_map.tsv'}:
+        try:
+            for r in csv.DictReader(open(smp, encoding='utf-8'), delimiter='\t'):
+                sc, lb = (r.get('source_code') or '').strip(), (r.get('bids_label') or '').strip()
+                if len(sc) >= 3 and sc.lower() != lb.lower():
+                    ctokens.add(sc.lower())
+        except (OSError, csv.Error):
+            pass
+    ctokens = sorted(ctokens)
     summary = json.load(open(os.path.join(ft, 'code', 'summary.json')))
     conv_commit = summary.get('converter_commit')
     rep = {'id': pid, 'cid': plan['cid'], 'enrich_version': ENRICH_VERSION, 'source_dir': src, 'sourcedata_name': srcname,
@@ -704,14 +715,16 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     rv = review_dir or f'{R6}/reviews'
     for p in sorted(glob.glob(f'{rv}/{pid}.md') + glob.glob(f'{rv}/verify/*{pid}*') + glob.glob(f'{rv}/*/{pid}.md')):
         code_files.append((f'code/review/{os.path.relpath(p, rv).replace(os.sep, "__")}', p))
-    for b in ('gate_report.json', 'conversion_report.json', 'validator.json', 'subject_map.tsv'):
+    for b in ('gate_report.json', 'conversion_report.json', 'validator.json'):
         if os.path.exists(f'{cd}/{b}'):
             code_files.append((f'code/review/conv_{b}', f'{cd}/{b}'))
+    if os.path.exists(f'{cd}/subject_map.tsv'):   # source code -> BIDS label: sourcedata context only
+        wfile(files_dir, 'sourcedata/subject_map.tsv', open(f'{cd}/subject_map.tsv', encoding='utf-8').read())
     for b in ('REVIEW_PASS', 'GATE', 'VERIFY_OK'):
         if os.path.exists(f'{W}/{b}'):
             code_files.append((f'code/review/{b}.txt', f'{W}/{b}'))
-    lc = f'{R6}/loadcheck/{pid}.json'
-    if os.path.exists(lc):
+    lc = f'{R6}/loadcheck/{pid}.json' if not files_tree else ''   # a corrected tree: the gate's own load check is added by enrich_one
+    if lc and os.path.exists(lc):
         code_files.append(('code/review/loadcheck.json', lc))
     # census + plan inputs of this dataset (for run.sh)
     meas, _ = load_measure(plan['cid'])
@@ -832,6 +845,12 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         entry.append('  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.')
         if rep.get('name_changed'):
             entry.append(f'  - Name changed to "{rep["name_changed"][1]}" (was "{rep["name_changed"][0]}").')
+        if show(tree, base, 'code/review/conv_subject_map.tsv') is not None and os.path.exists(f'{cd}/subject_map.tsv'):
+            entry.append('  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).')
+        if files_tree:
+            entry.append('  - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that '
+                         'named release participant codes removed from code/ (the source-code to label mapping is kept only in '
+                         'sourcedata/subject_map.tsv).')
         if not rep.get('amend_readded') and not rep.get('amend_removed'):
             entry[1] = f'  - sourcedata/{srcname}/ unchanged ({rep["sourcedata_files"]} files).'
     if changes:
@@ -1073,6 +1092,11 @@ def commit(pid, stage, tree, base, message):
     if os.path.exists(env['GIT_INDEX_FILE']):
         os.remove(env['GIT_INDEX_FILE'])
     git(tree, 'read-tree', base, env=env)
+    staged = set(walk_rel(files_dir))
+    old = [x for x in git(tree, 'ls-files', '-z', '--', 'code/review', env=env).decode('utf-8', 'surrogateescape').split('\0') if x]
+    drop = [x for x in old if x not in staged]
+    if drop:
+        git(tree, 'update-index', '-z', '--force-remove', '--stdin', inp=('\0'.join(drop) + '\0').encode('utf-8', 'surrogateescape'), env=env)
     pdir = os.path.join(stage, 'ptr')
     os.makedirs(pdir, exist_ok=True)
     paths, tps = [], []
@@ -1095,7 +1119,7 @@ def commit(pid, stage, tree, base, message):
     t = git(tree, 'write-tree', env=env).decode().strip()
     c = git(tree, 'commit-tree', t, '-p', base, '-m', message, env=env).decode().strip()
     os.remove(env['GIT_INDEX_FILE'])
-    return {'commit': c, 'tree': t, 'linked': linked, 'reused_objects': reused, 'annexed_new': len(rows), 'paths_written': len(lines)}
+    return {'commit': c, 'tree': t, 'dropped_review_files': drop, 'linked': linked, 'reused_objects': reused, 'annexed_new': len(rows), 'paths_written': len(lines)}
 
 
 def main(argv=None):
