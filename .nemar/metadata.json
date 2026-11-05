@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS hyperscanning during sandplay therapy and interview (Akimoto et al. 2021)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from client-therapist pairs measured simultaneously during sandplay therapy and interview sessions. It supports investigation of inter-brain synchronization and the neural basis of non-verbal psychotherapy. The data are a BIDS-NIRS (SNIRF) conversion of a public Dryad release, containing oxygenated hemoglobin signals from four pairs recorded with a Shimadzu system.",
+  "methods_description": "Each client-therapist pair was recorded simultaneously with one Shimadzu LABNIRS system using two identical 20-channel probe sets at 780, 805 and 830 nm. Only oxygenated hemoglobin (HbO) was exported. Task and interview events were marked during the sandplay session. Shimadzu text exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Akimoto, Michiko": {
       "orcid": "0000-0002-6004-4131",
@@ -15,6 +20,28 @@
     "Kubota, Yasutaka": {},
     "Seiyama, Akitoshi": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "sandplay therapy"
+    },
+    {
+      "term": "inter-brain synchronization"
+    },
+    {
+      "term": "Psychotherapy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
+    },
+    {
+      "term": "therapist-client relationship"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.2z34tmpmt",
@@ -37,45 +64,24 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "NIRS data during sandplay and interview",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "9.32 MB (5 files)"
+    "11.06 MB (6 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired simultaneously from client-therapist pairs during sandplay therapy and a subsequent interview. The data support study of inter-brain synchronization and the neural basis of non-verbal psychotherapy. This is a BIDS-NIRS (SNIRF) conversion of four pair recordings, with oxygenated hemoglobin signals recorded on a Shimadzu system.",
-  "methods_description": "Two identical 20-channel probe sets were recorded simultaneously with a Shimadzu LABNIRS system at 780, 805 and 830 nm, one for each member of a client-therapist pair. Only oxyHb values were exported. Shimadzu text exports were converted to SNIRF 1.1 with Mark codes mapped to events, and no filtering or resampling was applied.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "sandplay therapy"
-    },
-    {
-      "term": "Psychotherapy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
-    },
-    {
-      "term": "inter-brain synchronization"
-    },
-    {
-      "term": "therapist-client interaction"
-    }
-  ],
-  "source_hash": "4ee6ebb2ba8c1e8c29fc2048c33ac1efe419f5647a93a423560465825785f856"
+  "source_hash": "68717bc10ef9a1da93a7469444f229a82eeb52e8c0544b78b20a85c51f63594a"
 }
