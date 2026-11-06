@@ -1,3 +1,6 @@
+1.0.4
+  - channels.tsv: Hb unit mM.cm (Shimadzu export convention, was n/a); sidecars carry FactsProvenance; README Data provenance section and code/facts.json added (sources and confidence for device, wavelengths, rate, Hb unit, channel kinds, path length)
+  - README Known issues: single-chromophore note (HbO only; cannot be used for HbO/HbR-pair analyses); signals and events unchanged
 1.0.3
   - sourcedata/dryad_10.5061_dryad.2z34tmpmt/ unchanged (0 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
