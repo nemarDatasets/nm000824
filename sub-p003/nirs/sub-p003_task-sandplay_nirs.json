@@ -58,5 +58,7 @@
       "Quote": "p.4 \"Normally, in the case of adults, a lattice of optical fiber probes for emitting and receiving are spaced 30 mm apart (Fig. 4).\"",
       "Note": "Paper states the 2x8 holder but no distance; 30 mm is the Shimadzu standard adult holder spacing, not stated for this study - use only as a default."
     }
-  }
+  },
+  "ManufacturersModelName": "FOIRE-3000",
+  "NIRSPlacementScheme": "montage according to the 10-20 system, with reference to Fp1, F7, over bilateral prefrontal cortex, bilateral superior temporal cortex (see README)"
 }

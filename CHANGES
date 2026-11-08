@@ -1,3 +1,11 @@
+1.0.5
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 053a7f0b13f4; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.3389_fpsyg.2021.723211.txt (CC-BY).
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - *_nirs.json: ManufacturersModelName, NIRSPlacementScheme added to 4 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+  - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
+  - code/facts.json: facts from the paper/report appended with their provenance.
+
 1.0.4
   - channels.tsv: Hb unit mM.cm (Shimadzu export convention, was n/a); sidecars carry FactsProvenance; README Data provenance section and code/facts.json added (sources and confidence for device, wavelengths, rate, Hb unit, channel kinds, path length)
   - README Known issues: single-chromophore note (HbO only; cannot be used for HbO/HbR-pair analyses); signals and events unchanged

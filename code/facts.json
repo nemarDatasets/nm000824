@@ -49,6 +49,157 @@
       "source": "https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C)",
       "quote": "p.4 \"Normally, in the case of adults, a lattice of optical fiber probes for emitting and receiving are spaced 30 mm apart (Fig. 4).\"",
       "note": "Paper states the 2x8 holder but no distance; 30 mm is the Shimadzu standard adult holder spacing, not stated for this study - use only as a default."
+    },
+    "device.make": {
+      "value": "Shimadzu",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "We used multichannel NIRS (FOIRE-3000; Shimadzu, Kyoto, Japan)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.model": {
+      "value": "FOIRE-3000",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "We used multichannel NIRS (FOIRE-3000; Shimadzu, Kyoto, Japan)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        780,
+        805,
+        830
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "Near-infrared light was used at wavelengths of 780, 805, and 830 nm, and the time resolution was set to 0.13 s.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.sampling_rate_hz": {
+      "value": 7.69,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 15 (paper/report match 2026-11-08)",
+      "quote": "Near-infrared light was used at wavelengths of 780, 805, and 830 nm, and the time resolution was set to 0.13 s.",
+      "note": "paper/report match verdict agree: the deposited data agree (stated as a time resolution of 0.13 s (= 7.69 Hz))"
+    },
+    "placement.n_sources": {
+      "value": 16,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 4, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "16 emitters and 16 detectors from one NIRS machine were divided into two halves, and eight emitters and eight detectors were placed into a holder comprising a 2 × 8 array",
+      "note": "paper/report match verdict agree: the deposited data agree (per recording (two people); 8 emitters per person)"
+    },
+    "placement.n_detectors": {
+      "value": 16,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 4, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "16 emitters and 16 detectors from one NIRS machine were divided into two halves, and eight emitters and eight detectors were placed into a holder comprising a 2 × 8 array",
+      "note": "paper/report match verdict agree: the deposited data agree (per recording (two people); 8 detectors per person)"
+    },
+    "placement.n_channels": {
+      "value": 40,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 4, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "which resulted in a total of 20 measurement channels for each subject || Channels 1–21 were assigned to Cls, and Channels 22–40 were assigned to Ths.",
+      "note": "paper/report match verdict agree: the deposited data agree (20 channels per person, 40 per pair recording)"
+    },
+    "placement.sd_distance_mm": {
+      "value": 30,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 4, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "these channels covered the bilateral prefrontal and superior temporal cortices, with a separation of 3 cm",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.system": {
+      "value": "10-20",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 4, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "Following the international 10–20 system of electrode placement (refer to Figures 1A,B), these channels covered the bilateral prefrontal and superior temporal cortices",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "Fp1",
+        "F7"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 4, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "Channels ch9, ch6, and ch3 were located along the line connecting Fp1–F7 of the 10–20 system.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (also: midpoint between detectors 7 and 3 placed 3 cm above the nasion)"
+    },
+    "placement.holder": {
+      "value": "2 x 8 array holder on a swimming cap",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 4, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "eight emitters and eight detectors were placed into a holder comprising a 2 × 8 array || Arrays were attached to swimming caps positioned on each participant’s head",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.regions": {
+      "value": [
+        "bilateral prefrontal cortex",
+        "bilateral superior temporal cortex"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 4, paragraph 17 (paper/report match 2026-11-08)",
+      "quote": "these channels covered the bilateral prefrontal and superior temporal cortices",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 12,
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "Altogether, six volunteer Cls and six volunteer Ths participated in this study. || one female-female pair was excluded from the analysis, and the remaining five pairs were analyzed",
+      "note": "paper/report match verdict disagree: the deposited data show 4; the data were kept (6 clients + 6 therapists (6 pairs); 1 pair excluded for NIRS acquisition problems, 5 pairs analysed; deposit 'subjects' are pair recordings (4))"
+    },
+    "participants.age_mean": {
+      "value": {
+        "clients": 21.5,
+        "therapists": 39.7
+      },
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "The age of Cls ranged from 19 to 28 years (i.e., mean age = 21.5 years, SD = 3.0) and between 23 and 49 years for Ths (i.e., mean age = 39.7 years, SD = 8.2).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_sd": {
+      "value": {
+        "clients": 3.0,
+        "therapists": 8.2
+      },
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "The age of Cls ranged from 19 to 28 years (i.e., mean age = 21.5 years, SD = 3.0) and between 23 and 49 years for Ths (i.e., mean age = 39.7 years, SD = 8.2).",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_range": {
+      "value": {
+        "clients": [
+          19,
+          28
+        ],
+        "therapists": [
+          23,
+          49
+        ]
+      },
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "The age of Cls ranged from 19 to 28 years (i.e., mean age = 21.5 years, SD = 3.0) and between 23 and 49 years for Ths",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "paper",
+      "source": "paper doi:10.3389/fpsyg.2021.723211, page 3, paragraph 11 (paper/report match 2026-11-08)",
+      "quote": "The age of Cls ranged from 19 to 28 years",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "paper doi:10.5061/dryad.2z34tmpmt, record > description (Methods), paragraph 5 (paper/report match 2026-11-08)",
+      "quote": "Six clients (Cls＝ healthy volunteer students) and six volunteer therapists (Ths) participated in this study.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (healthy student clients and therapists, aged 19-49)"
     }
   },
   "confidence_classes": {
