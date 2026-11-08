@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning during sandplay therapy and interview (Akimoto et al. 2021)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from client-therapist pairs during sandplay therapy and an interview. Oxygenated hemoglobin signals were recorded simultaneously from both participants with a Shimadzu FOIRE-3000 multichannel system (20 channels per person). The recordings support investigation of inter-brain synchronization and the neural basis of non-verbal psychotherapy. This is a BIDS-NIRS (SNIRF) conversion of the original Dryad release.",
-  "methods_description": "Concentration changes of oxygenated hemoglobin were measured with a Shimadzu FOIRE-3000 multichannel NIRS system using wavelengths of 780, 805 and 830 nm at about 7.69 Hz (0.13 s time resolution). Each client-therapist pair was recorded simultaneously with two identical 20-channel probe sets. Shimadzu text exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from client-therapist pairs during sandplay therapy and interview sessions. Two 20-channel probe sets were recorded simultaneously with a Shimadzu FOIRE-3000 system to study inter-brain synchronization and the neural basis of non-verbal psychotherapy. This copy is a BIDS-NIRS (SNIRF) conversion of four recordings from the original public Dryad release.",
+  "methods_description": "Multichannel NIRS (Shimadzu FOIRE-3000) was used to measure oxygenated hemoglobin concentration changes at wavelengths of 780, 805, and 830 nm with a time resolution of 0.13 s (about 7.69 Hz). Each client-therapist pair was recorded simultaneously with two 20-channel probe sets. Shimadzu text exports were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,7 +39,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
     },
     {
-      "term": "hemoglobin"
+      "term": "therapist-client interaction"
     }
   ],
   "related_identifiers": [
@@ -74,6 +74,7 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".pdf",
     ".png",
     ".py",
@@ -82,5 +83,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "7e9efc0041a46b236644f4a9ea6d40534eb5e2895cca18c830a21c219859e7c0"
+  "source_hash": "df31b51b368d5e1d0b4bfb17b07e589810b582cead115ddae674dbaa59975357"
 }
