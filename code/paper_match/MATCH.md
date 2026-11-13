@@ -2,7 +2,7 @@
 
 - Paper: Michiko Akimoto (first author) (2021). Inter-Brain Synchronization During Sandplay Therapy: Individual Analyses. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2021.723211
 - Association: confirmed (data statement: data on Dryad (share link datadryad.org/stash/share/...) / deposit ReferencesAndLinks https://doi.org/10.5061/dryad.2z34tmpmt and doi 10.3389/fp [...]; N: 6 client-therapist pairs recorded, 1 pair excluded, 5 pairs analysed / deposit 4 sub-* folders, each one pair recording (client and therapist channels in one [...]; task: simulated sandplay session and post-sandplay interview / deposit TaskName sandplay; device: Shimadzu FOIRE-3000, 780/805/830 nm, 0.13 s; 16 emitters/16 detectors split into two 20-channel sets / deposit Shimadzu, 7.69231 Hz; 16 sources, 16 dete [...]; authors: Akimoto M, Tanaka T, Ito J, Kubota Y, Seiyama A (Frontiers in Psychology) / deposit same five authors).
-- Match made by the facts lane against commit 053a7f0b13f4a042d4ab2d86edcf3e22ec2c3825; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 053a7f0b13f4 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
