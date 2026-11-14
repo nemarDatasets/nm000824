@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS hyperscanning during sandplay therapy and interview (Akimoto et al. 2021)",
-  "description": "This dataset contains fNIRS hyperscanning recordings from client-therapist pairs during sandplay therapy and interview sessions. Simultaneous multichannel recordings were acquired with a Shimadzu FOIRE-3000 system to examine inter-brain synchronization and the neural basis of non-verbal psychotherapy. The data are converted to BIDS-NIRS (SNIRF) from the original Dryad release.",
-  "methods_description": "Two 20-channel probe sets per pair were recorded simultaneously with a Shimadzu FOIRE-3000 multichannel NIRS system at wavelengths of 780, 805 and 830 nm with 0.13 s time resolution (about 7.69 Hz). Hemoglobin concentration-length values (mM·cm) were exported as text tables and converted to SNIRF.",
+  "title": "fNIRS hyperscanning during sandplay therapy and a follow-up interview in client-therapist pairs (Akimoto et al. 2021)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from client-therapist pairs during sandplay therapy and a follow-up interview. Simultaneous multichannel recordings (two 20-channel probe sets per pair) were acquired with a Shimadzu FOIRE-3000 system to study inter-brain synchronization as a neural basis of non-verbal psychotherapy. This copy is a BIDS-NIRS (SNIRF) conversion of four client-therapist pair recordings from the public Dryad release.",
+  "methods_description": "Oxygenated hemoglobin changes were measured with a Shimadzu FOIRE-3000 multichannel NIRS system at wavelengths of 780, 805 and 830 nm with a time resolution of 0.13 s (about 7.69 Hz). Each client-therapist pair was recorded simultaneously using two identical 20-channel probe sets. Text exports were converted to SNIRF 1.1 with event markers preserved.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,15 +31,15 @@
       "term": "sandplay therapy"
     },
     {
+      "term": "inter-brain synchronization"
+    },
+    {
       "term": "Psychotherapy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
     },
     {
-      "term": "inter-brain synchronization"
-    },
-    {
-      "term": "therapist-client interaction"
+      "term": "client-therapist interaction"
     }
   ],
   "related_identifiers": [
@@ -64,6 +64,12 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Japan Society for the Promotion of Science",
+      "award_number": "25380953"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -83,11 +89,5 @@
     ".tsv",
     ".txt"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Japan Society for the Promotion of Science",
-      "award_number": "25380953"
-    }
-  ],
-  "source_hash": "75ed058a84e8726770e11ede59f901d98d8255e7b96cd8188adabdb4b3e92ba7"
+  "source_hash": "0e93d7ac00861334009884d3e1aecdd181cc2aa550aeef154aebcf894d8b8537"
 }
