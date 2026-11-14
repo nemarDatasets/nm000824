@@ -1,3 +1,8 @@
+1.0.9
+  - Name changed to "fNIRS hyperscanning during sandplay therapy and a follow-up interview in client-therapist pairs (Akimoto et al. 2021)" (was "fNIRS hyperscanning during sandplay therapy and interview (Akimoto et al. 2021)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.8
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
