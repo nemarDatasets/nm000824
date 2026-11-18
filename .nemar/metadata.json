@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning during sandplay therapy and a follow-up interview in client-therapist pairs (Akimoto et al. 2021)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from client-therapist pairs during sandplay therapy and a follow-up interview. Two 20-channel probe sets were recorded simultaneously with a Shimadzu FOIRE-3000 system, yielding oxygenated hemoglobin signals. The data support investigation of inter-brain synchronization and the neural basis of non-verbal psychotherapy. This is a BIDS-NIRS (SNIRF) conversion of a public Dryad release.",
-  "methods_description": "Multichannel NIRS (Shimadzu FOIRE-3000) was used with wavelengths of 780, 805 and 830 nm and a time resolution of 0.13 s (about 7.69 Hz). Each client-therapist pair was recorded simultaneously with two 20-channel probe sets with 30 mm source-detector spacing. Hemoglobin values are provided in mM·cm.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from client-therapist pairs during sandplay therapy and a follow-up interview. Recordings were made simultaneously from both members of each pair with a Shimadzu FOIRE-3000 system, using two 20-channel probe sets. The data support investigation of inter-brain synchronization and the neural basis of non-verbal psychotherapy, and are provided in BIDS-NIRS format (SNIRF) as oxygenated hemoglobin signals.",
+  "methods_description": "Multichannel NIRS (Shimadzu FOIRE-3000) measured concentration changes in oxy-hemoglobin at wavelengths of 780, 805 and 830 nm with a time resolution of 0.13 s (about 7.69 Hz). Each client-therapist pair was recorded simultaneously with two identical 20-channel probe sets at 30 mm source-detector spacing. Hemoglobin values are in mM·cm.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -89,5 +89,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "77adad4b307dddbea4daabe81f136e56685a1695641b50316914a8a63715de7d"
+  "source_hash": "15bed03ceb370e7c1151bfccfe601458387260d0ec94f1e098c0d70620262196"
 }
