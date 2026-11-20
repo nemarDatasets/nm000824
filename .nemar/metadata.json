@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS hyperscanning during sandplay therapy and a follow-up interview in client-therapist pairs (Akimoto et al. 2021)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from client-therapist pairs during sandplay therapy and a follow-up interview. Recordings were acquired simultaneously from both members of each pair with a Shimadzu multichannel system, and are provided as oxygenated hemoglobin time courses in BIDS-NIRS (SNIRF) format. The data support investigation of inter-brain synchronization and the neural basis of non-verbal psychotherapy.",
-  "methods_description": "Simultaneous fNIRS recordings of client and therapist were made with a Shimadzu FOIRE-3000 multichannel system using two 20-channel probe sets, at wavelengths of 780, 805 and 830 nm and a time resolution of 0.13 s (about 7.69 Hz). Hemoglobin values are in mM·cm and event markers were converted to SNIRF stim groups.",
+  "title": "NIRS data during sandplay and interview",
+  "description": "Multichannel fNIRS recordings from client-therapist pairs measured simultaneously during sandplay therapy and interview. The dataset supports analysis of inter-brain synchronization in non-verbal psychotherapy. It contains oxygenated hemoglobin signals from two 20-channel probe sets per pair, recorded with a Shimadzu FOIRE-3000 system and converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Hemoglobin concentration changes were recorded with a Shimadzu FOIRE-3000 multichannel NIRS system using wavelengths of 780, 805 and 830 nm, at a time resolution of 0.13 s (about 7.69 Hz). Each client and therapist wore a 20-channel probe set, and event markers were converted to SNIRF stim groups.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "hyperscanning"
+      "term": "sandplay therapy"
     },
     {
-      "term": "sandplay therapy"
+      "term": "hyperscanning"
     },
     {
       "term": "inter-brain synchronization"
@@ -39,7 +39,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
     },
     {
-      "term": "client-therapist interaction"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -87,7 +87,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "479b4890c88f2ed42687dd2c150e4f3230dfaf9b82690356ff3bcba8696f9293"
+  "source_hash": "633b1254304cf4d75fcbafcf12c6b283e571f4aaa2a7170bc0e1e72ea0d22575"
 }
