@@ -3,7 +3,9 @@
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffpsyg.2021.723211-blue)](https://doi.org/10.3389/fpsyg.2021.723211)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) concentration changes, not measured light intensities. The values are those of the release, unchanged.
+- The repository record (doi:10.5061/dryad.2z34tmpmt) says: "We used multichannel NIRS (FOIRE-3000; Shimadzu, Kyoto, Japan) to measure the time courses of concentration changes regarding oxy-and deoxy-Hb during a simulated sandplay session (i.e., 10 minutes at maximum) and post-sandplay interviews (i.e., approximately 5 minutes)." Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports.
 ## Original description (repository metadata, shortened)
 
 Interactions between the client (Cl) and therapist (Th) evolve therapeutic relationships in psychotherapy. An interpersonal link or therapeutic space is implicitly developed wherein certain important elements are expressed and shared. However, neural basis of psychotherapy, especially of non-verbal [...]
