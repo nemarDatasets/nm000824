@@ -60,5 +60,6 @@
     }
   },
   "ManufacturersModelName": "FOIRE-3000",
-  "NIRSPlacementScheme": "montage according to the 10-20 system, with reference to Fp1, F7, over bilateral prefrontal cortex, bilateral superior temporal cortex (see README)"
+  "NIRSPlacementScheme": "montage according to the 10-20 system, with reference to Fp1, F7, over bilateral prefrontal cortex, bilateral superior temporal cortex (see README)",
+  "SNIRFContainerNotes": "HbO and HbR are in /nirs/data1, ordered by source-detector pair. No value was changed. Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered. mne.io.read_raw_snirf (MNE-Python 1.13.2) still does not open these files because of their content (a data type or chromophore set the released reader does not accept; see mne-tools/mne-python pull requests 14562 and 14608). h5py or a SNIRF library reads them; they pass the pysnirf2 validator."
 }
