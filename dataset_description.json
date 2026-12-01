@@ -29,17 +29,17 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5061/dryad.2z34tmpmt",
+      "DOI": "10.5061/dryad.2z34tmpmt",
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpmt"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyg.2021.723211).",
-  "DatasetVersion": "1.0.16",
+  "DatasetVersion": "1.0.17",
   "EthicsApprovals": [
     "The committee on Research Ethics and Interest Conflict of Toyo Eiwa University and the Ethics Committee of Kyoto University approved all aspects of the study protocol"
   ],
   "Funding": [
     "Japan Society for the Promotion of Science, 25380953"
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }

@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Interactions between the client (Cl) and therapist (Th) evolve therapeutic relationships in psychotherapy. An interpersonal link or therapeutic space is implicitly developed wherein certain important elements are expressed and shared. However, neural basis of psychotherapy, especially of non-verbal [...]
 
+
+## Citation and contact
+
+Akimoto, Michiko, Tanaka, Takuma, Ito, Junko, Kubota, Yasutaka, Seiyama, Akitoshi. "NIRS data during sandplay and interview". https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpmt. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: dryad (dryad:10.5061/dryad.2z34tmpmt)
@@ -19,6 +24,17 @@ Interactions between the client (Cl) and therapist (Th) evolve therapeutic relat
 - Publication year: 2021
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - Associated paper: doi:10.3389/fpsyg.2021.723211 (Inter-Brain Synchronization During Sandplay Therapy: Individual Analyses) [paper link (confirmed, repo;reverse;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The committee on Research Ethics and Interest Conflict of Toyo Eiwa University and the Ethics Committee of Kyoto University approved all aspects of the study protocol.
+
+
+## At a glance
+
+- 4 participant(s); 4 SNIRF recording(s); task(s): sandplay; device (sidecar): Shimadzu FOIRE-3000; sampling 7.69231 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
