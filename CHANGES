@@ -1,3 +1,9 @@
+1.0.16 2026-12-01
+  - README: reconciled the source inventory with the Dryad release (5 files; Data_5.csv byte-identical to Data_4.csv, not converted), corrected HbO/HbR statements to HbO only, stated that no original CSVs are retained in sourcedata, and added the source use restrictions (no sandtray images in the release or this copy).
+  - Removed code/qc PNG plots and the paper PDF from the tree (document/image files flagged by the identifier screen); the paper stays cited by DOI and its text copy is retained.
+  - No recording data file changed.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name is "NIRS data during sandplay and interview", the title of the upstream record (since 2026-11-20); the earlier entries that give another Name describe names no longer in use. README title set to match.
