@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS data during sandplay and interview",
-  "description": "Multichannel functional near-infrared spectroscopy (fNIRS) recordings of client-therapist pairs measured simultaneously during a simulated sandplay therapy session (up to 10 minutes) and a post-session interview (about 5 minutes). The release contains oxygenated haemoglobin concentration changes from two 20-channel probe sets per pair, supporting analyses of inter-brain synchronization in psychotherapy. This BIDS-NIRS (SNIRF) copy converts four recordings from the original Dryad release without altering the values.",
-  "methods_description": "Recorded with a Shimadzu FOIRE-3000 multichannel NIRS system using wavelengths of 780, 805 and 830 nm and a time resolution of 0.13 s (about 7.69 Hz). Two identical 20-channel probe sets measured a client and a therapist simultaneously during sandplay and a subsequent interview. Shimadzu text exports were converted to SNIRF with oxyHb values unchanged.",
+  "description": "Multichannel functional near-infrared spectroscopy (fNIRS) recordings of client-therapist pairs during simulated sandplay therapy sessions and post-sandplay interviews. The BIDS-NIRS (SNIRF) copy holds oxygenated haemoglobin concentration changes from 4 pairs, recorded simultaneously with two 20-channel probe sets. The data support investigation of the neural basis of non-verbal psychotherapy and of inter-brain synchronization between client and therapist.",
+  "methods_description": "Time courses of oxy- and deoxy-haemoglobin concentration changes were measured with a multichannel NIRS system (Shimadzu FOIRE-3000) at wavelengths of 780, 805 and 830 nm and about 7.69 Hz sampling. Recordings covered a simulated sandplay session (up to 10 minutes) and a post-sandplay interview (about 5 minutes). Client and therapist were recorded simultaneously.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,7 +39,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
     },
     {
-      "term": "oxygenated hemoglobin"
+      "term": "oxygenated haemoglobin"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "43338fc8a8e8fb0a9c9684bf9c0368d4f652144f73a28f43e94f2fd3778da4fa"
+  "source_hash": "6262f68479fbd3007b0852ff2c24ea8604b98058bc7eb7b0e83b85ea98f80c1d"
 }
