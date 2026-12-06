@@ -34,12 +34,12 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyg.2021.723211).",
-  "DatasetVersion": "1.0.17",
+  "DatasetVersion": "1.0.18",
   "EthicsApprovals": [
     "The committee on Research Ethics and Interest Conflict of Toyo Eiwa University and the Ethics Committee of Kyoto University approved all aspects of the study protocol"
   ],
   "Funding": [
     "Japan Society for the Promotion of Science, 25380953"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }

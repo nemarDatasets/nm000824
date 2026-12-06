@@ -1,4 +1,4 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR deposit
 
 ## dryad_10.5061_dryad.2z34tmpmt/: the original release (no files retained in this copy)
 
@@ -6,7 +6,7 @@
 - Title (repository metadata): NIRS data during sandplay and interview
 - Retrieved: 2026-11-04T11:08:41Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Files: 0 of 5 original files (0 of 17,279,731 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 0 of 5 original files (0 of 17,279,731 bytes), same relative paths as released.
 - Checksums: dryad_10.5061_dryad.2z34tmpmt/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 5}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 7 files) are not part of the release and are not included.
 
