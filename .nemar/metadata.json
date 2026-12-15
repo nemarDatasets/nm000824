@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS data during sandplay and interview",
-  "description": "Multichannel functional near-infrared spectroscopy (fNIRS) recordings of oxygenated haemoglobin concentration changes from client-therapist pairs recorded simultaneously during a simulated sandplay therapy session (up to 10 minutes) and a post-session interview (about 5 minutes). The data come from a study of inter-brain synchronization during sandplay therapy. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release and contains 4 client-therapist pairs.",
-  "methods_description": "Data were acquired with a Shimadzu FOIRE-3000 multichannel NIRS system using wavelengths of 780, 805 and 830 nm and a sampling rate of about 7.69 Hz (0.13 s time resolution). Two 20-channel probe sets recorded each client-therapist pair simultaneously. Shimadzu text exports of HbO concentration changes were converted unchanged to SNIRF.",
+  "description": "Multichannel functional near-infrared spectroscopy (fNIRS) recordings of client-therapist pairs measured simultaneously during a simulated sandplay therapy session (up to 10 minutes) and a post-sandplay interview (about 5 minutes). The release contains oxygenated haemoglobin concentration changes for 4 pairs, recorded with a Shimadzu FOIRE-3000 system. It was collected to study the neural basis of non-verbal psychotherapy and inter-brain synchronization. This copy is a BIDS-NIRS (SNIRF) conversion of the Dryad release.",
+  "methods_description": "Two 20-channel probe sets were used with a Shimadzu FOIRE-3000 multichannel NIRS system to record the client and therapist at the same time. The wavelengths were 780, 805 and 830 nm, and the sampling rate was about 7.69 Hz (time resolution 0.13 s). Concentration changes of haemoglobin were recorded during simulated sandplay and the post-sandplay interview.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,9 +39,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "oxygenated hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -90,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "95c20380ce63345950f6175ae724816c1d302ea455183a5ff462df60b4d37898"
+  "source_hash": "11fc54358c1656da8ec7743ef3f5323f4ddcba99bf71c467ba83084a6243255f"
 }
