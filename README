@@ -13,7 +13,7 @@ Interactions between the client (Cl) and therapist (Th) evolve therapeutic relat
 
 ## Citation and contact
 
-Akimoto, Michiko, Tanaka, Takuma, Ito, Junko, Kubota, Yasutaka, Seiyama, Akitoshi. "NIRS data during sandplay and interview". https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpmt. This deposit is a signal-identical BIDS conversion of that release.
+Akimoto, Michiko, Tanaka, Takuma, Ito, Junko, Kubota, Yasutaka, Seiyama, Akitoshi. "NIRS data during sandplay and interview". https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpmt. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -34,7 +34,7 @@ Akimoto, Michiko, Tanaka, Takuma, Ito, Junko, Kubota, Yasutaka, Seiyama, Akitosh
 
 ## At a glance
 
-- 4 participant(s); 4 SNIRF recording(s); task(s): sandplay; device (sidecar): Shimadzu FOIRE-3000; sampling 7.69231 Hz (conversion is signal-identical; details in Conversion below).
+- 4 participant(s); 4 SNIRF recording(s); task(s): sandplay; device (sidecar): Shimadzu FOIRE-3000; sampling 7.69231 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
