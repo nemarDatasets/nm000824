@@ -1,3 +1,6 @@
+1.0.22	2026-12-20
+  - Aligned Directory layout subject folder labels in README with exact committed sub-* directories.
+
 1.0.21	2026-12-20
   - Replaced LICENSE with official NEMAR CC0-1.0 text and normalized CHANGES headers.
   - Replaced workstation paths in code/ with <PATH_TO_DATA>, aligned GeneratedBy converter name, removed phantom path mentions, and added Directory layout to README.
