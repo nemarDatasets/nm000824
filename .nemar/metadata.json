@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS data during sandplay and interview",
-  "description": "This dataset contains multichannel functional near-infrared spectroscopy (fNIRS) recordings of simultaneous client-therapist pairs during a simulated sandplay therapy session and the post-session interview. It was acquired with a Shimadzu FOIRE-3000 system and supports analyses of inter-brain synchronization in psychotherapy. This BIDS-NIRS copy provides released oxygenated haemoglobin concentration changes for 4 pairs, converted to SNIRF.",
-  "methods_description": "Multichannel NIRS (Shimadzu FOIRE-3000) measured oxy-Hb concentration changes at wavelengths of 780, 805 and 830 nm, with a sampling rate of about 7.69 Hz. Client and therapist were recorded simultaneously during a sandplay session of up to 10 minutes, followed by an interview of about 5 minutes.",
+  "description": "This dataset contains multichannel functional near-infrared spectroscopy (fNIRS) recordings of client-therapist pairs measured simultaneously during a simulated sandplay therapy session and a post-session interview. It provides oxygenated haemoglobin concentration changes recorded with a Shimadzu FOIRE-3000 system for four pairs. The data support study of the neural basis of non-verbal psychotherapy and inter-brain synchronization. This copy is a BIDS-NIRS (SNIRF) conversion of the public Dryad release.",
+  "methods_description": "Hyperscanning fNIRS was recorded with a Shimadzu FOIRE-3000 multichannel system using two 20-channel probe sets, one per client and therapist. Wavelengths were 780, 805 and 830 nm, with a sampling rate of about 7.69 Hz. Recordings covered a sandplay session of up to 10 minutes and a post-sandplay interview of about 5 minutes. Released oxyHb values were converted unchanged to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,15 +31,15 @@
       "term": "sandplay therapy"
     },
     {
-      "term": "Psychotherapy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
-    },
-    {
       "term": "hyperscanning"
     },
     {
       "term": "inter-brain synchronization"
+    },
+    {
+      "term": "Psychotherapy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
     },
     {
       "term": "oxygenated hemoglobin"
@@ -92,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "026193b22d2399863e787c4ec6cd8d6a543611452cc71401ae268e20d8f2c0e4"
+  "source_hash": "e0c0ddf841c2bb85c1e168c06bc0d091ba28d829a7b14a202a8d4418c3a3b114"
 }
