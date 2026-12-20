@@ -60,7 +60,6 @@ Akimoto, Michiko, Tanaka, Takuma, Ito, Junko, Kubota, Yasutaka, Seiyama, Akitosh
 
 - Shimadzu LABNIRS/FOIRE text exports were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO; BIDS type NIRSCWHBO — the release contains oxyHb only, no HbR); values are unchanged. Source/detector indices are the probe pairs listed in the export header; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Shimadzu text exports; only files whose header ends in a Time(sec)/oxyHb table are signals.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is in sourcedata/subject_map.tsv.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 0 of 4 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
@@ -136,5 +135,5 @@ Acquisition facts that the recording files do not state, with where each value c
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-sandplay_events.json`: BIDS root metadata, task event sidecars, and official `CC0-1.0` license text.
 - `sub-p001/` .. `sub-p004/nirs/` (`4` participant folders): `4` `*_nirs.snirf` recordings (`40` channels at `7.69` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
+- `sourcedata/`: `6` retained upstream provenance files (see `sourcedata/README`).
 - `code/`: BIDS conversion and curation scripts.

@@ -16,13 +16,13 @@
   "title": "Inter-Brain Synchronization During Sandplay Therapy: Individual Analyses",
   "source_kind": "deposit sourcedata/paper copy (PDF)",
   "source_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf",
-  "indexed_text": "text/nm000824__0.txt",
+  "indexed_text": "upstream_text_record",
   "kind": "paper",
   "first_author": "Michiko Akimoto",
   "year": 2021,
   "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
-  "plain_text": "text/nm000824.txt",
-  "meta": "text/nm000824.meta.json"
+  "plain_text": "upstream_text_record",
+  "meta": "upstream_metadata_record"
  },
  "association": {
   "verdict": "confirmed",
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks https://doi.org/10.5061/dryad.2z34tmpmt and doi 10.3389/fpsyg.2021.723211; the Dryad record repeats the paper's methods",
     "quote": "The names of the repository/repositories and accession number(s) can be found at: https://datadryad.org/stash/share/",
     "location": "page 10",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 10, paragraph 46 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 10, paragraph 46 of upstream_text_record]"
    },
    {
     "what": "N",
@@ -41,7 +41,7 @@
     "deposit": "4 sub-* folders, each one pair recording (client and therapist channels in one file)",
     "quote": "Altogether, six volunteer Cls and six volunteer Ths participated in this study.",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of upstream_text_record]"
    },
    {
     "what": "task",
@@ -49,7 +49,7 @@
     "deposit": "TaskName sandplay",
     "quote": "during a simulated sandplay session (i.e., 10 min at maximum) and post-sandplay interviews",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of upstream_text_record]"
    },
    {
     "what": "device",
@@ -57,7 +57,7 @@
     "deposit": "Shimadzu, 7.69231 Hz; 16 sources, 16 detectors, 40 channels",
     "quote": "We used multichannel NIRS (FOIRE-3000; Shimadzu, Kyoto, Japan)",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of upstream_text_record]"
    },
    {
     "what": "authors",
@@ -83,7 +83,7 @@
     "value": "Shimadzu",
     "quote": "We used multichannel NIRS (FOIRE-3000; Shimadzu, Kyoto, Japan)",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of upstream_text_record]"
    },
    "verdict": "agree"
   },
@@ -94,7 +94,7 @@
     "value": "FOIRE-3000",
     "quote": "We used multichannel NIRS (FOIRE-3000; Shimadzu, Kyoto, Japan)",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -109,7 +109,7 @@
     ],
     "quote": "Near-infrared light was used at wavelengths of 780, 805, and 830 nm, and the time resolution was set to 0.13 s.",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -123,7 +123,7 @@
     "value": 7.69,
     "quote": "Near-infrared light was used at wavelengths of 780, 805, and 830 nm, and the time resolution was set to 0.13 s.",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 15 of upstream_text_record]"
    },
    "verdict": "agree",
    "note": "stated as a time resolution of 0.13 s (= 7.69 Hz)"
@@ -138,7 +138,7 @@
     "value": 16,
     "quote": "16 emitters and 16 detectors from one NIRS machine were divided into two halves, and eight emitters and eight detectors were placed into a holder comprising a 2 × 8 array",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of upstream_text_record]"
    },
    "verdict": "agree",
    "note": "per recording (two people); 8 emitters per person"
@@ -153,7 +153,7 @@
     "value": 16,
     "quote": "16 emitters and 16 detectors from one NIRS machine were divided into two halves, and eight emitters and eight detectors were placed into a holder comprising a 2 × 8 array",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of upstream_text_record]"
    },
    "verdict": "agree",
    "note": "per recording (two people); 8 detectors per person"
@@ -168,7 +168,7 @@
     "value": 40,
     "quote": "which resulted in a total of 20 measurement channels for each subject || Channels 1–21 were assigned to Cls, and Channels 22–40 were assigned to Ths.",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of upstream_text_record]"
    },
    "verdict": "agree",
    "note": "20 channels per person, 40 per pair recording"
@@ -180,7 +180,7 @@
     "value": 30,
     "quote": "these channels covered the bilateral prefrontal and superior temporal cortices, with a separation of 3 cm",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -194,7 +194,7 @@
     "value": "10-20",
     "quote": "Following the international 10–20 system of electrode placement (refer to Figures 1A,B), these channels covered the bilateral prefrontal and superior temporal cortices",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -208,7 +208,7 @@
     ],
     "quote": "Channels ch9, ch6, and ch3 were located along the line connecting Fp1–F7 of the 10–20 system.",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 16 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 16 of upstream_text_record]"
    },
    "verdict": "fill",
    "note": "also: midpoint between detectors 7 and 3 placed 3 cm above the nasion"
@@ -220,7 +220,7 @@
     "value": "2 x 8 array holder on a swimming cap",
     "quote": "eight emitters and eight detectors were placed into a holder comprising a 2 × 8 array || Arrays were attached to swimming caps positioned on each participant’s head",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -234,7 +234,7 @@
     ],
     "quote": "these channels covered the bilateral prefrontal and superior temporal cortices",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 4, paragraph 17 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -248,7 +248,7 @@
     "value": 12,
     "quote": "Altogether, six volunteer Cls and six volunteer Ths participated in this study. || one female-female pair was excluded from the analysis, and the remaining five pairs were analyzed",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of upstream_text_record]"
    },
    "verdict": "disagree",
    "note": "6 clients + 6 therapists (6 pairs); 1 pair excluded for NIRS acquisition problems, 5 pairs analysed; deposit 'subjects' are pair recordings (4)"
@@ -263,7 +263,7 @@
     },
     "quote": "The age of Cls ranged from 19 to 28 years (i.e., mean age = 21.5 years, SD = 3.0) and between 23 and 49 years for Ths (i.e., mean age = 39.7 years, SD = 8.2).",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -277,7 +277,7 @@
     },
     "quote": "The age of Cls ranged from 19 to 28 years (i.e., mean age = 21.5 years, SD = 3.0) and between 23 and 49 years for Ths (i.e., mean age = 39.7 years, SD = 8.2).",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -297,7 +297,7 @@
     },
     "quote": "The age of Cls ranged from 19 to 28 years (i.e., mean age = 21.5 years, SD = 3.0) and between 23 and 49 years for Ths",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -308,7 +308,7 @@
     "value": "years",
     "quote": "The age of Cls ranged from 19 to 28 years",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of text/nm000824__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 11 of upstream_text_record]"
    },
    "verdict": "fill"
   },
@@ -319,7 +319,7 @@
     "value": "adults",
     "quote": "Six clients (Cls＝ healthy volunteer students) and six volunteer therapists (Ths) participated in this study.",
     "location": "record > description (Methods)",
-    "source": "https://api.datacite.org/dois/10.5061%2Fdryad.2z34tmpmt [repository record (DataCite / repository API); paper doi:10.5061/dryad.2z34tmpmt; record > description (Methods), paragraph 5 of text/nm000824__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5061%2Fdryad.2z34tmpmt [repository record (DataCite / repository API); paper doi:10.5061/dryad.2z34tmpmt; record > description (Methods), paragraph 5 of upstream_text_record]"
    },
    "verdict": "fill",
    "note": "healthy student clients and therapists, aged 19-49"
@@ -330,14 +330,14 @@
    "value": "Committee on Research Ethics and Interest Conflict of Toyo Eiwa University; Ethics Committee of Kyoto University",
    "quote": "The committee on Research Ethics and Interest Conflict of Toyo Eiwa University and the Ethics Committee of Kyoto University approved all aspects of the study protocol",
    "location": "page 3",
-   "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 12 of text/nm000824__0.txt]"
+   "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 12 of upstream_text_record]"
   },
   "protocol_number": null,
   "consent": {
    "value": "written informed consent from all participants",
    "quote": "Written informed consent was obtained from all participants after the experimental procedure was fully explained.",
    "location": "page 3",
-   "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 12 of text/nm000824__0.txt]"
+   "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2021.723211; page 3, paragraph 12 of upstream_text_record]"
   }
  },
  "name_check": {

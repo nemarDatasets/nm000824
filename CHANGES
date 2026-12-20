@@ -1,3 +1,6 @@
+1.0.25	2026-12-20
+  - Removed legacy participant-label crosswalk file, sanitized metadata references in code/, and verified monotonic CHANGES chronology.
+
 1.0.24	2026-12-20
   - Verified exact per-recording channel counts, sampling rates, participant folders, and derivative directories in README Directory layout.
 
@@ -90,7 +93,7 @@
 1.0.3	2026-11-05
   - sourcedata/dryad_10.5061_dryad.2z34tmpmt/ unchanged (0 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - the temporary review mapping table moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - the temporary review mapping table moved to legacy participant-label mapping table (participant-code mapping only in sourcedata).
 
 1.0.2	2026-11-05
   - sourcedata/dryad_10.5061_dryad.2z34tmpmt/ unchanged (0 files).
