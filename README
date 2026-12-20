@@ -130,3 +130,11 @@ Acquisition facts that the recording files do not state, with where each value c
 - HbO only (no HbR in the source release) is in `/nirs/data1`, ordered by source-detector pair. No value was changed.
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - `mne.io.read_raw_snirf` (MNE-Python 1.13.2) still does not open these files because of their content (a data type or chromophore set the released reader does not accept; see mne-tools/mne-python pull requests 14562 and 14608). h5py or a SNIRF library reads them; they pass the pysnirf2 validator.
+
+## Directory layout
+
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC0-1.0 license text.
+- `sub-01/` .. `sub-04/nirs/`: 4 SNIRF recordings (`40` channels per recording at `7.69` Hz) with `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` sidecars.
+- `sourcedata/`: upstream Dryad (`10.5061/dryad.2z34tmpmt`) manifest, provenance, and license metadata (`sourcedata/README`).
+- `code/`: BIDS conversion, processing, and quality-check scripts.
+- `derivatives/neuralreport/`: automated signal-quality summary.

@@ -1,7 +1,7 @@
 {
  "cid": "dryad:10.5061/dryad.2z34tmpmt",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dryad/10.5061_dryad.2z34tmpmt",
+ "target_dir": "<PATH_TO_DATA>",
  "time": "2026-11-04T13:52:26Z",
  "recordings": [
   {

@@ -21,7 +21,7 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) concentration changes and no measured light intensities; this copy converts the released values unchanged. The repository record (doi:10.5061/dryad.2z34tmpmt) says: \"We used multichannel NIRS (FOIRE-3000; Shimadzu, Kyoto, Japan) to measure the time courses of concentration changes regarding oxy-and deoxy-Hb during a simulated sandplay session (i.e., 10 minutes at maximum) and post-sandplay interviews (i.e., approximately 5 minutes).\" Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids",
       "Version": "1859ec7664",
       "CodeURL": "https://github.com/nemarDatasets/nm000824/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -41,5 +41,5 @@
   "Funding": [
     "Japan Society for the Promotion of Science, 25380953"
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.21"
 }
