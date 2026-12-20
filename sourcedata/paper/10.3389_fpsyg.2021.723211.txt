@@ -1,7 +1,7 @@
 # Plain text of the paper: Michiko Akimoto (first author) (2021). Inter-Brain Synchronization During Sandplay Therapy: Individual Analyses. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2021.723211
 # Source of this copy: https://www.frontiersin.org/articles/10.3389/fpsyg.2021.723211/pdf (publishedVersion), retrieved 2026-11-08T15:28:18Z; source sha256 9fb67f00e34e8898756f735e36df07814ee06a9dbd83e0285dd2c26923acdc9a.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text during BIDS curation (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 
