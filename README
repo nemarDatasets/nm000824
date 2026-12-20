@@ -34,7 +34,7 @@ Akimoto, Michiko, Tanaka, Takuma, Ito, Junko, Kubota, Yasutaka, Seiyama, Akitosh
 
 ## At a glance
 
-- 4 participant(s); 4 SNIRF recording(s); task(s): sandplay; device (sidecar): Shimadzu FOIRE-3000; sampling 7.69231 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 4 participant(s); 4 SNIRF recording(s); task(s): sandplay; device (sidecar): Shimadzu FOIRE-3000; sampling 7.69231 Hz (conversion is converted from upstream recordings; see the Conversion section).
 
 ## Contents of this copy
 
@@ -135,5 +135,6 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-sandplay_events.json`: BIDS root metadata, task event sidecars, and official `CC0-1.0` license text.
 - `sub-p001/` .. `sub-p004/nirs/` (`4` participant folders): `4` `*_nirs.snirf` recordings (`40` channels at `7.69` Hz) and BIDS sidecars.
+- `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
 - `code/`: BIDS conversion and curation scripts.
