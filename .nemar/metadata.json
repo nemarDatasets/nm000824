@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS data during sandplay and interview",
-  "description": "Multichannel near-infrared spectroscopy (NIRS) recordings of prefrontal hemodynamics from simultaneously measured client-therapist pairs during a simulated sandplay therapy session and a subsequent interview. The dataset contains oxygenated hemoglobin concentration changes for four pairs, released as a BIDS-NIRS (SNIRF) conversion of a Dryad deposit. It supports analysis of inter-brain synchronization in non-verbal psychotherapy, including correlations in lateral prefrontal and frontopolar regions.",
-  "methods_description": "Hemodynamics were recorded with a multichannel NIRS system (Shimadzu FOIRE-3000, 7.69 Hz sampling, wavelengths 780/805/830 nm) in the prefrontal cortex of client-therapist pairs. Each pair took part in a simulated sandplay session (up to 10 minutes) followed by an interview of about 5 minutes. Two 20-channel probe sets were used per pair.",
+  "description": "This dataset contains multichannel near-infrared spectroscopy (fNIRS) recordings of oxygenated haemoglobin concentration changes from the prefrontal cortex of client-therapist pairs. Pairs were measured simultaneously during a simulated sandplay session and a subsequent interview. The data were collected to study inter-brain synchronization as a neural basis of therapeutic alliance and empathy in non-verbal psychotherapy. This copy is a BIDS-NIRS (SNIRF) conversion of the Dryad release.",
+  "methods_description": "Hemodynamics were recorded simultaneously from client-therapist pairs with a multichannel NIRS system (Shimadzu FOIRE-3000, 7.69 Hz sampling, wavelengths 780/805/830 nm) during a simulated sandplay session (up to 10 minutes) and a post-sandplay interview (about 5 minutes). Shimadzu text exports were converted to SNIRF with values unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,10 +31,10 @@
       "term": "sandplay therapy"
     },
     {
-      "term": "hyperscanning"
+      "term": "inter-brain synchronization"
     },
     {
-      "term": "inter-brain synchronization"
+      "term": "hyperscanning"
     },
     {
       "term": "Prefrontal Cortex",
@@ -94,5 +94,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "63d0cd503be6f71bb6a566ce40d579a97170e38217cf015fdcc818d58cbd088d"
+  "source_hash": "f11e4ab84a95d023e1d0fd2a6aa252b40584c1e99f006fe912d69ccfe923ac5f"
 }
