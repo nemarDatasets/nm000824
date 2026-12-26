@@ -1,4 +1,53 @@
 {
-  "dataset_id": "nm000824",
-  "status": "ok"
+  "n_subjects": 4,
+  "n_recordings": 4,
+  "recording_hours": 1.0169,
+  "signal": "HbO only, as released",
+  "reader": "h5py (MNE-Python does not open single-chromophore files)",
+  "recordings": [
+    {
+      "recording": "sub-p001_task-sandplay_nirs.snirf",
+      "n_channels": 40,
+      "n_samples": 6206,
+      "sampling_frequency_hz": 7.6923,
+      "duration_s": 806.65,
+      "non_finite_samples": 0,
+      "constant_channels": 0,
+      "median_channel_sd_mM_cm": 0.0328,
+      "max_channel_sd_mM_cm": 0.0873
+    },
+    {
+      "recording": "sub-p002_task-sandplay_nirs.snirf",
+      "n_channels": 40,
+      "n_samples": 6994,
+      "sampling_frequency_hz": 7.6923,
+      "duration_s": 909.09,
+      "non_finite_samples": 0,
+      "constant_channels": 0,
+      "median_channel_sd_mM_cm": 0.0235,
+      "max_channel_sd_mM_cm": 0.0843
+    },
+    {
+      "recording": "sub-p003_task-sandplay_nirs.snirf",
+      "n_channels": 40,
+      "n_samples": 8645,
+      "sampling_frequency_hz": 7.6923,
+      "duration_s": 1123.72,
+      "non_finite_samples": 0,
+      "constant_channels": 0,
+      "median_channel_sd_mM_cm": 0.421,
+      "max_channel_sd_mM_cm": 0.902
+    },
+    {
+      "recording": "sub-p004_task-sandplay_nirs.snirf",
+      "n_channels": 40,
+      "n_samples": 6319,
+      "sampling_frequency_hz": 7.6923,
+      "duration_s": 821.34,
+      "non_finite_samples": 0,
+      "constant_channels": 0,
+      "median_channel_sd_mM_cm": 0.0202,
+      "max_channel_sd_mM_cm": 0.0869
+    }
+  ]
 }

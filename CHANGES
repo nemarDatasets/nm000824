@@ -1,3 +1,9 @@
+1.0.28	2026-12-26
+  - derivatives/neuralreport/: replaced the placeholder page with a report measured from the 4 recordings; code/qc/hbo_report.py writes it.
+  - README and code/facts.json: corrected the stated value range and the note on the first sample.
+  - README: noted that the signal of sub-p003 is larger than in the other recordings, and gave the converted files as a count.
+  - No recording, channel or event file changed.
+
 1.0.27	2026-12-26
   - README: replaced the truncated description with the full abstract of the Dryad record, removed statements about source files and a paper copy that are not in this dataset, and corrected the directory layout.
   - SourceDatasets Version set to 4, the Dryad version that was converted (was 1).

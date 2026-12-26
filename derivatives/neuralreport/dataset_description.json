@@ -1,11 +1,11 @@
 {
-  "Name": "nm000824 NeuralReport",
-  "BIDSVersion": "1.9.0",
+  "Name": "HbO signal report",
+  "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
-      "Name": "NeuralReport",
-      "Version": "1.0.0"
+      "Name": "hbo_report.py",
+      "Description": "code/qc/hbo_report.py in this dataset"
     }
   ]
 }
