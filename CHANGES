@@ -1,3 +1,9 @@
+1.0.27	2026-12-26
+  - README: replaced the truncated description with the full abstract of the Dryad record, removed statements about source files and a paper copy that are not in this dataset, and corrected the directory layout.
+  - SourceDatasets Version set to 4, the Dryad version that was converted (was 1).
+  - code/README: stated that the source files must be downloaded from Dryad before the conversion is re-run, and removed references to files that are not present.
+  - No recording, channel or event file changed.
+
 1.0.26	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Removed FactsProvenance sidecar blocks, scrubbed remaining internal paths/tokens and ellipsis placeholders in code/ and README, and aligned metadata.

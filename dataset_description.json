@@ -31,7 +31,7 @@
     {
       "DOI": "10.5061/dryad.2z34tmpmt",
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.2z34tmpmt",
-      "Version": "1"
+      "Version": "4"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyg.2021.723211).",
@@ -41,5 +41,5 @@
   "Funding": [
     "Japan Society for the Promotion of Science, 25380953"
   ],
-  "Version": "1.0.26"
+  "Version": "1.0.27"
 }
