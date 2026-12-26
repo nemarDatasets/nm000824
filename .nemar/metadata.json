@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NIRS data during sandplay and interview",
-  "description": "Multichannel near-infrared spectroscopy (NIRS) recordings of the prefrontal cortex from client-therapist pairs measured simultaneously during a simulated sandplay session and a post-sandplay interview. The dataset supports analysis of inter-brain synchronization as a neural basis of therapeutic alliance and empathy in non-verbal psychotherapy. This BIDS-NIRS copy contains oxygenated haemoglobin concentration changes for 4 pairs, converted from the Dryad release.",
-  "methods_description": "Hemodynamics were recorded simultaneously from client and therapist with a multichannel NIRS system (Shimadzu FOIRE-3000; 780, 805 and 830 nm; about 7.69 Hz sampling) over the prefrontal cortex during a sandplay session (up to 10 minutes) and a post-sandplay interview (about 5 minutes). Shimadzu text exports were converted to SNIRF with the HbO values unchanged.",
+  "description": "Multichannel near-infrared spectroscopy (NIRS) recordings of prefrontal hemodynamics from simultaneously measured client-therapist pairs during a simulated sandplay therapy session and a subsequent interview. The dataset contains oxygenated hemoglobin concentration changes for four pairs, released as a BIDS-NIRS (SNIRF) conversion of a Dryad deposit. It supports analysis of inter-brain synchronization in non-verbal psychotherapy, including correlations in lateral prefrontal and frontopolar regions.",
+  "methods_description": "Hemodynamics were recorded with a multichannel NIRS system (Shimadzu FOIRE-3000, 7.69 Hz sampling, wavelengths 780/805/830 nm) in the prefrontal cortex of client-therapist pairs. Each pair took part in a simulated sandplay session (up to 10 minutes) followed by an interview of about 5 minutes. Two 20-channel probe sets were used per pair.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,13 +22,16 @@
   },
   "keywords": [
     {
-      "term": "NIRS"
+      "term": "fNIRS"
     },
     {
-      "term": "hyperscanning"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "sandplay therapy"
+    },
+    {
+      "term": "hyperscanning"
     },
     {
       "term": "inter-brain synchronization"
@@ -42,11 +45,6 @@
       "term": "Psychotherapy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D011613"
-    },
-    {
-      "term": "Empathy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004645"
     }
   ],
   "related_identifiers": [
@@ -96,5 +94,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7b7696aba46cc77e7161c54e4e5f5dfcd66cf3bc8ba8fdec2d7a67a44730fcb6"
+  "source_hash": "63d0cd503be6f71bb6a566ce40d579a97170e38217cf015fdcc818d58cbd088d"
 }
