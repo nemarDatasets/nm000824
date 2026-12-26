@@ -29,7 +29,7 @@ def measure(path):
         "n_channels": int(data.shape[1]),
         "n_samples": int(data.shape[0]),
         "sampling_frequency_hz": round(float(1 / np.median(np.diff(time))), 4),
-        "duration_s": round(float(time[-1] - time[0]), 2),
+        "duration_s": round(float(time.size * np.median(np.diff(time))), 2),
         "non_finite_samples": int((~np.isfinite(data)).sum()),
         "constant_channels": int((sd == 0).sum()),
         "median_channel_sd_mM_cm": round(float(np.median(sd)), 4),
@@ -60,6 +60,7 @@ def main(root):
 
     summary = {
         "n_subjects": len({p.parts[-3] for p in files}),
+        "subject_unit": "client–therapist pair",
         "n_recordings": len(rows),
         "recording_hours": round(sum(r["duration_s"] for r in rows) / 3600, 4),
         "signal": "HbO only, as released",
@@ -80,7 +81,7 @@ def main(root):
         "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>" + html.escape(title) + "</title>"
         "<style>body{font-family:Arial,sans-serif;margin:2em}td,th{border:1px solid #ccc;padding:4px 8px}"
         "table{border-collapse:collapse;font-size:13px}</style></head><body><h1>" + html.escape(title) + "</h1>"
-        "<p>Measured from the SNIRF recordings of this dataset. Blue: each channel with its mean removed. "
+        "<p>Each recording covers one pair. Duration is sample count times sample interval. The unit follows the device convention. Blue: each channel with its mean removed. "
         "Orange: median over channels. No filtering and no pass/fail rating is applied.</p>"
         f"<table>{table}</table>{body}</body></html>\n"
     )
@@ -89,7 +90,7 @@ def main(root):
         f"Signal summary of the {len(rows)} recordings, written by `code/qc/hbo_report.py`.\n\n"
         "- `report.html`: table and channel traces for each recording.\n"
         "- `summary.json`: the same numbers.\n\n"
-        "The recordings hold HbO only. MNE-Python does not open them, so they are read with h5py.\n"
+        "Each subject folder represents a pair. Durations include one interval per sample. The recordings hold HbO only. MNE-Python does not open them, so they are read with h5py.\n"
         "The report describes the signals and gives no pass/fail rating.\n"
     )
     (out / "dataset_description.json").write_text(json.dumps({

@@ -19,7 +19,20 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# Reconstruct the inventory directly from the five Dryad v4 exports.
+from pathlib import Path
+import csv
+exports = [Path(src) / f"Data_{i}.csv" for i in range(1, 6)]
+meas = {"recordings": []}
+for export in exports:
+    with export.open(encoding="latin-1", newline="") as stream:
+        header = next(line for line in csv.reader(stream) if "Time(sec)" in line)
+    if [label.strip() for label in header[5:]] != ["oxyHb"] * 40:
+        raise ValueError("Expected 40 oxyHb columns in each export")
+    meas["recordings"].append({"format": "generic:csv", "path": export.name,
+                               "why": "Time(sec)", "fp": None})
+if exports[-1].read_bytes() != exports[-2].read_bytes():
+    raise ValueError("Expected identical fourth and fifth files in Dryad v4")
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

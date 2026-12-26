@@ -1,3 +1,10 @@
+1.0.29	2026-12-26
+  - README.md and participants.json explain the paired recordings, Dryad v4 duplicate, HbO units and omissions.
+  - Added 24 named phase boundaries to the event tables alongside 20 instrument markers.
+  - Documented the probe spacing and full approval statement from the study.
+  - Rebuilt the conversion inventory from the CSVs and added sample and timing checks.
+  - Updated the HbO report to use sample-count durations consistent with the sidecars.
+
 1.0.28	2026-12-26
   - derivatives/neuralreport/: replaced the placeholder page with a report measured from the 4 recordings; code/qc/hbo_report.py writes it.
   - README and code/facts.json: corrected the stated value range and the note on the first sample.

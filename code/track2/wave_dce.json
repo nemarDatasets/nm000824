@@ -1,57 +1,57 @@
 {
- "base": "13e084a3994a3de794375cec54f70e520701736b",
- "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
- "inputs": {
-  "C": {
-   "base": "13e084a3994a3de794375cec54f70e520701736b",
-   "json_sha256": "a595afd2e895af51549e59c71e0f4e47b99cef3a1aa0d351b0bb5570b1823d57",
-   "path": "<PATH_TO_DATA>",
-   "ready_sha256": "cbaaccf7a5d82f662539d2279e3e3d0cfbc5e93f53ca217c93639ee49890819b"
-  }
- },
- "payloads_added": [
-  "C"
- ],
- "payloads_skipped": {
-  "D": "montage QA fail: montage QA failed this tree: deposit in deposits_fail (entry code geomd0_v35, utc 2026-11-12T01:41:24Z, status final under the revised rule: every READY tree of this code )"
- },
- "results": {
-  "C": {
-   "codes_added": 1,
-   "column": "trial_type",
-   "evidence": [
-    {
-     "code": "*",
-     "finding": "round 1: 0 code(s) with a stated meaning, unmapped 1. Shimadzu Mark code 1 (5 per file); the release files also have a labelled Event column (Rest, Task, Interview start/end; Dryad usage notes: task-start and interview-start mark the start of sandtray and interview) that this deposit did not convert; the Mark code itself is not defined.",
-     "quote": "",
-     "source": "C/levels/nm000824.json (wave C round 1, no READY; snapshot C/c2/r1_snapshot)"
-    },
-    {
-     "code": "*",
-     "finding": "event_codes status not_stated; mapped 0; papers: 10.3389/fpsyg.2021.723211 (deposit_pdf)",
-     "quote": "",
-     "source": "audit317/paper_montage_1111/evidence/nm000824.json (paper round, miner D)"
+  "base": "13e084a3994a3de794375cec54f70e520701736b",
+  "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+  "inputs": {
+    "C": {
+      "base": "13e084a3994a3de794375cec54f70e520701736b",
+      "json_sha256": "a595afd2e895af51549e59c71e0f4e47b99cef3a1aa0d351b0bb5570b1823d57",
+      "path": "<PATH_TO_DATA>",
+      "ready_sha256": "cbaaccf7a5d82f662539d2279e3e3d0cfbc5e93f53ca217c93639ee49890819b"
     }
-   ],
-   "existing_differs": 0,
-   "files_changed": [
-    "task-sandplay_events.json"
-   ],
-   "n_levels": 1,
-   "payload_base": "13e084a3994a3de794375cec54f70e520701736b",
-   "per_file": [
-    {
-     "codes_added": 1,
-     "file": "task-sandplay_events.json",
-     "how": "Levels added"
+  },
+  "payloads_added": [
+    "C"
+  ],
+  "payloads_skipped": {
+    "D": "montage QA fail: montage QA failed this tree: deposit in deposits_fail (entry code geomd0_v35, utc 2026-11-12T01:41:24Z, status final under the revised rule: every READY tree of this code )"
+  },
+  "results": {
+    "C": {
+      "codes_added": 1,
+      "column": "trial_type",
+      "evidence": [
+        {
+          "code": "*",
+          "finding": "The original conversion kept numeric Mark events. The later BIDS event tables also include named Event boundaries. The meaning of Mark code 1 remains unspecified.",
+          "quote": "",
+          "source": "Dryad v4 CSV headers and usage notes, https://doi.org/10.5061/dryad.2z34tmpmt"
+        },
+        {
+          "code": "*",
+          "finding": "The original conversion kept numeric Mark events. The later BIDS event tables also include named Event boundaries. The meaning of Mark code 1 remains unspecified.",
+          "quote": "",
+          "source": "Dryad v4 CSV headers and usage notes, https://doi.org/10.5061/dryad.2z34tmpmt"
+        }
+      ],
+      "existing_differs": 0,
+      "files_changed": [
+        "task-sandplay_events.json"
+      ],
+      "n_levels": 1,
+      "payload_base": "13e084a3994a3de794375cec54f70e520701736b",
+      "per_file": [
+        {
+          "codes_added": 1,
+          "file": "task-sandplay_events.json",
+          "how": "Levels added"
+        }
+      ],
+      "status": "added",
+      "unmapped": [
+        "1"
+      ]
     }
-   ],
-   "status": "added",
-   "unmapped": [
-    "1"
-   ]
-  }
- },
- "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
- "written_by": "fnirs_bids.track2_dce build-dce (NEMAR BIDS enrichment, Track 2 wave DCE)"
+  },
+  "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+  "written_by": "fnirs_bids.track2_dce build-dce (NEMAR BIDS enrichment, Track 2 wave DCE)"
 }

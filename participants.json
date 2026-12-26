@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS identifier for one simultaneous client–therapist recording. Each row represents a pair of people sharing one time axis and instrument."
   }
 }
