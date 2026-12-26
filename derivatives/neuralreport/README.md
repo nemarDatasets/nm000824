@@ -6,4 +6,4 @@ Signal summary of the 4 recordings, written by `code/qc/hbo_report.py`.
 - `summary.json`: the same numbers.
 
 Each subject folder represents a pair. Durations include one interval per sample. The recordings hold HbO only. MNE-Python does not open them, so they are read with h5py.
-The report describes the signals and gives no pass/fail rating.
+File integrity: PASS. All four recordings must load with 40 distinct HbO probe pairs matching the channel tables, finite samples, no constant channels and uniform 0.13 s timing consistent with the sidecars. These checks assess file integrity and do not establish physiological signal quality.

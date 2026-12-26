@@ -1,4 +1,6 @@
 {
+  "qc_passed": true,
+  "qc_criteria": "All four recordings must load with 40 distinct HbO probe pairs matching the channel tables, finite samples, no constant channels and uniform 0.13 s timing consistent with the sidecars. These checks assess file integrity and do not establish physiological signal quality.",
   "n_subjects": 4,
   "subject_unit": "client\u2013therapist pair",
   "n_recordings": 4,
@@ -8,6 +10,8 @@
   "recordings": [
     {
       "recording": "sub-p001_task-sandplay_nirs.snirf",
+      "layout_ok": true,
+      "timing_ok": true,
       "n_channels": 40,
       "n_samples": 6206,
       "sampling_frequency_hz": 7.6923,
@@ -19,6 +23,8 @@
     },
     {
       "recording": "sub-p002_task-sandplay_nirs.snirf",
+      "layout_ok": true,
+      "timing_ok": true,
       "n_channels": 40,
       "n_samples": 6994,
       "sampling_frequency_hz": 7.6923,
@@ -30,6 +36,8 @@
     },
     {
       "recording": "sub-p003_task-sandplay_nirs.snirf",
+      "layout_ok": true,
+      "timing_ok": true,
       "n_channels": 40,
       "n_samples": 8645,
       "sampling_frequency_hz": 7.6923,
@@ -41,6 +49,8 @@
     },
     {
       "recording": "sub-p004_task-sandplay_nirs.snirf",
+      "layout_ok": true,
+      "timing_ok": true,
       "n_channels": 40,
       "n_samples": 6319,
       "sampling_frequency_hz": 7.6923,

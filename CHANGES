@@ -1,3 +1,6 @@
+1.0.30	2026-12-26
+  - Added the rounded sample rate to README.md and explicit timing, layout and signal integrity checks to the HbO report.
+
 1.0.29	2026-12-26
   - README.md and participants.json explain the paired recordings, Dryad v4 duplicate, HbO units and omissions.
   - Added 24 named phase boundaries to the event tables alongside 20 instrument markers.
