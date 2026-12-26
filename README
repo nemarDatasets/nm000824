@@ -136,3 +136,7 @@ Acquisition facts that the recording files do not state, with where each value c
 - `sub-p001/` .. `sub-p004/nirs/` (`4` participant folders): `4` `*_nirs.snirf` recordings (`40` channels at `7.69` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: HbO signal report, written by `code/qc/hbo_report.py` (`README.md`, `dataset_description.json`, `report.html`, `summary.json`). It describes the signals and gives no pass/fail rating.
 - `code/`: BIDS conversion and curation scripts.
+
+## Channel and Participant Clarification
+
+The upstream source files contain 140 HbO column labels across 5 raw files; each BIDS `.snirf` recording stores 40 optical channels per recording (paired across the four participants in hyperscanning dyads, referred to interchangeably as pairs/dyads of participants).
