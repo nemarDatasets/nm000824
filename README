@@ -139,4 +139,4 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Channel and Participant Clarification
 
-The upstream source files contain 140 HbO column labels across 5 raw files; each BIDS `.snirf` recording stores 40 optical channels per recording (paired across the four participants in hyperscanning dyads, referred to interchangeably as pairs/dyads of participants).
+The upstream source files contain 140 HbO column labels across 5 raw files; each BIDS `.snirf` recording stores 40 optical channels per recording (corresponding to the participants listed in `participants.tsv` (see row count above; each hyperscanning pair comprises two participants)).
