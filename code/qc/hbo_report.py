@@ -40,6 +40,7 @@ def measure(path):
 
 def main(root):
     out = root / "derivatives" / "neuralreport"
+    title = json.loads((root / "dataset_description.json").read_text())["Name"] + ": HbO signal report"
     files = sorted(root.glob("sub-*/nirs/*_nirs.snirf"))
     assert files, "no recordings found"
     rows, figs = [], []
@@ -76,15 +77,15 @@ def main(root):
         for r, b in zip(rows, figs)
     )
     (out / "report.html").write_text(
-        "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>HbO signal report</title>"
+        "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>" + html.escape(title) + "</title>"
         "<style>body{font-family:Arial,sans-serif;margin:2em}td,th{border:1px solid #ccc;padding:4px 8px}"
-        "table{border-collapse:collapse;font-size:13px}</style></head><body><h1>HbO signal report</h1>"
+        "table{border-collapse:collapse;font-size:13px}</style></head><body><h1>" + html.escape(title) + "</h1>"
         "<p>Measured from the SNIRF recordings of this dataset. Blue: each channel with its mean removed. "
         "Orange: median over channels. No filtering and no pass/fail rating is applied.</p>"
         f"<table>{table}</table>{body}</body></html>\n"
     )
     (out / "README.md").write_text(
-        "# HbO signal report\n\n"
+        f"# {title}\n\n"
         f"Signal summary of the {len(rows)} recordings, written by `code/qc/hbo_report.py`.\n\n"
         "- `report.html`: table and channel traces for each recording.\n"
         "- `summary.json`: the same numbers.\n\n"
@@ -92,7 +93,7 @@ def main(root):
         "The report describes the signals and gives no pass/fail rating.\n"
     )
     (out / "dataset_description.json").write_text(json.dumps({
-        "Name": "HbO signal report",
+        "Name": title,
         "BIDSVersion": "1.10.0",
         "DatasetType": "derivative",
         "GeneratedBy": [{"Name": "hbo_report.py", "Description": "code/qc/hbo_report.py in this dataset"}],

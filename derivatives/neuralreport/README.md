@@ -1,4 +1,4 @@
-# HbO signal report
+# NIRS data during sandplay and interview: HbO signal report
 
 Signal summary of the 4 recordings, written by `code/qc/hbo_report.py`.
 
