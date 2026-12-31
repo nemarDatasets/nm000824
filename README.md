@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000824-blue)](https://doi.org/10.82901/nemar.nm000824)
+
 # NIRS data during sandplay and interview
 
 This BIDS-NIRS derivative contains 4 simultaneous client–therapist recordings from simulated sandplay sessions and the interviews that followed. Each SNIRF file contains processed changes in oxygenated haemoglobin (HbO) for both members of one pair.
